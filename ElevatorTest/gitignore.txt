@@ -1,0 +1,16 @@
+﻿# VS / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# SQLite
+*.db
+*.db-shm
+*.db-wal
+
+# Logs & artifacts
+*.log
+publish/
+*.zip
